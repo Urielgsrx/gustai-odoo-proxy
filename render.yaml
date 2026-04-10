@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: gustai-odoo-proxy
+    env: node
+    buildCommand: ""
+    startCommand: node index.js
+    envVars:
+      - key: PORT
+        value: 3000

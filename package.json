@@ -1,0 +1,12 @@
+{
+  "name": "gustai-odoo-proxy",
+  "version": "1.0.0",
+  "description": "CORS proxy for Gustai Odoo integration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
